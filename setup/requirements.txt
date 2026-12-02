@@ -772,7 +772,7 @@ setuptools==84.2.1
     # via pyinstaller
 sounddevice==0.5.6
     # via assistant
-speechrecognition==3.17.0
+speechrecognition==3.18.0
     # via assistant
 standard-aifc==3.13.0
     # via speechrecognition
