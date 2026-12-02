@@ -9,7 +9,7 @@ dependencies = [
     "keyboard>=0.13.5",
     "pygame-ce>=2.5.7",
     "sounddevice>=0.5.5",
-    "speechrecognition>=3.17.0",
+    "speechrecognition>=3.18.0",
 ]
 
 [dependency-groups]
